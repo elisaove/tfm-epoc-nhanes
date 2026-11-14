@@ -1,0 +1,10 @@
+# Datos
+data/originales/
+data/procesado/
+
+# Resultados generados 
+resultados/
+
+# Archivos autogenerados por Jupyter y Python
+.ipynb_checkpoints/
+__pycache__/
