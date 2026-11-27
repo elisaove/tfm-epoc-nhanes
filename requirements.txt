@@ -8,3 +8,4 @@ plotnine
 plotly
 statsmodels
 imbalanced-learn
+tensorflow
