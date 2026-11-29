@@ -9,3 +9,5 @@ plotly
 statsmodels
 imbalanced-learn
 tensorflow
+shiny
+hypercorn
